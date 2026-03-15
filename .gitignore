@@ -1,0 +1,18 @@
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Git and editor metadata
+.git/
+.svn/
+.hg/
+.idea/
+.vs/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Local virtual environments
+.venv/
+venv/
